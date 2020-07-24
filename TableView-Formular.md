@@ -53,3 +53,41 @@ This example includes the following points
   </validations>
 </tongue:FXTongue>
 ```
+
+# Adjusted controller for Person row creation
+```java
+package de.dc.fx.tongue.demo.person.controller;
+	
+import de.dc.fx.tongue.demo.person.model.Person;
+import de.dc.fx.tongue.demo.person.model.PersonTableViewControllerIDs;
+import javafx.event.ActionEvent;
+import javafx.scene.input.KeyEvent;
+public class PersonTableViewController extends BasePersonTableViewController{
+
+	public void onTextNameKeyReleased(KeyEvent e) {
+		renderer.validateBy(PersonTableViewControllerIDs.validatorNameNotEmpty);
+	}
+	public void onTextFamilynameKeyReleased(KeyEvent e) {
+		renderer.validateBy(PersonTableViewControllerIDs.validatorFamilynameNotEmpty);
+	}
+	public void onTextIsManKeyReleased(KeyEvent e) {
+		renderer.validateBy(PersonTableViewControllerIDs.validatorIsManNotEmpty);
+	}
+	public void onTextAgeKeyReleased(KeyEvent e) {
+		renderer.validateBy(PersonTableViewControllerIDs.validatorAgeNotEmpty);
+	}
+	
+	public void onButtonCreateAction(ActionEvent e) {
+		boolean validate = renderer.validate();
+		if (validate) {
+			String name = model.getTextFieldFamilyname();
+			String familyname = model.getTextFieldFamilyname();
+			boolean isMan = Boolean.parseBoolean(model.getTextFieldIsMan());
+			int age = Integer.parseInt(model.getTextFieldAge());
+			model.masterDataPerson().add(new Person(name, familyname, isMan, age));
+		}else {
+			System.out.println("Mandatory fields required");
+		}
+	}
+}
+```
