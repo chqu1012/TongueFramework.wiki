@@ -12,6 +12,11 @@ This example includes the following points
 ![Tongue TableView Form](https://github.com/chqu1012/TongueFramework/blob/master/de.dc.fx.tongue.build/images/0011_tableform_example.PNG)  
 
 # Content of the Tongue File
+* Save this file unter this path with the name "./resources/de/dc/fx/tongue/demo/person/PersonTableView.tongue".
+* Open this file in the Tongue TreeViewer Editor
+* Generate BaseController, Controller, Binding Model, Model and Id classes
+* Enhanced the controller class with row creation content.
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <tongue:FXTongue xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:tongue="http://www.frateranatis.org/fx/tongue" packageUri="de.dc.fx.tongue.demo.person" controllerName="PersonTableViewController" modelName="PersonTableViewModel" tonguePath="./resources/de/dc/fx/tongue/demo/person/PersonTableView.tongue">
