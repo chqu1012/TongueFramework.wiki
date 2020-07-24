@@ -1,0 +1,1 @@
+This page briefly explains how to create a table with form in less than 5 minutes.
