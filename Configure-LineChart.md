@@ -1,4 +1,4 @@
-This page briefly explains how to create a LineChart with randomized values.
+This page briefly explains how to create a LineChart with randomized values. This example can be find in [here](https://github.com/chqu1012/TongueFramework/tree/master/de.dc.fx.tongue.examples/linechart)
 
 This example includes the following points
 
