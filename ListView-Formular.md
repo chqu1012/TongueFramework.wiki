@@ -121,3 +121,32 @@ public class PersonViewController extends BasePersonViewController{
 	}
 }
 ```
+
+# Define custom cell factory
+To display the desired text a custom cell listview should be created and set in the tongue file.
+
+![Tongue Framework Overview](https://github.com/chqu1012/TongueFramework/blob/master/de.dc.fx.tongue.build/images/0013_listview_cellFactory.PNG) 
+
+![Tongue Framework Overview](https://github.com/chqu1012/TongueFramework/blob/master/de.dc.fx.tongue.build/images/0013_listview_cellFactory_tongue.PNG) 
+
+The ListCell class
+```java
+package de.dc.fx.tongue.demo.person.cell;
+
+import de.dc.fx.tongue.demo.person.model.Person;
+import javafx.scene.control.ListCell;
+
+public class PersonListCell extends ListCell<Person>{
+
+	@Override
+	protected void updateItem(Person item, boolean empty) {
+		super.updateItem(item, empty);
+		if (item == null || empty) {
+			setText(null);
+			setGraphic(null);
+		}else {
+			setText(item.getName()+", "+item.getFamilyname());
+		}
+	}
+}
+```
