@@ -38,7 +38,7 @@ This example includes the following points
 ```
 
 # Controller class
-````java
+```java
 package de.dc.fx.tongue.demo.person.controller;
 	
 import java.util.Random;
